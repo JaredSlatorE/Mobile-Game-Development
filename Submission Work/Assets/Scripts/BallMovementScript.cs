@@ -33,7 +33,14 @@ namespace Ball.Movement
 
         void Update()
         {
+            if (Accelerometer != null)
+            {
+                CalculateAccelerometerMovement(Accelerometer);
+            }
+        }
 
+        private void CalculateAccelerometerMovement(Accelerometer accelerometer)
+        {
             CurrentTime += Time.deltaTime;
             if ((CurrentTime > DelayTime) && IsOnGround)
             {
