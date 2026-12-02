@@ -1,9 +1,16 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
+guid: b55bc74855c62084b9e513d1f83ebdce
+folderAsset: yes
+DefaultImporter:
+  externalObjects: {}
+=======
 guid: 3ad9b87dffba344c89909c6d1b1c17e1
 folderAsset: yes
 timeCreated: 1475593892
 licenseType: Store
 DefaultImporter:
+>>>>>>> main
   userData: 
   assetBundleName: 
   assetBundleVariant: 
