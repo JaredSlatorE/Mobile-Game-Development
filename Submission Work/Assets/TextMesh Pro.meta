@@ -1,6 +1,13 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Submission Work/Assets/TextMesh Pro.meta
 guid: f54d1bd14bd3ca042bd867b519fee8cc
 folderAsset: yes
+========
+guid: 731f1baa9d144a9897cb1d341c2092b8
+folderAsset: yes
+timeCreated: 1442040525
+licenseType: Pro
+>>>>>>>> parent of c59c047 (Merge branch 'main' of https://github.com/JaredSlatorE/Mobile-Game-Development):Submission Work/Assets/TextMesh Pro/Resources/Fonts & Materials.meta
 DefaultImporter:
   externalObjects: {}
   userData: 
