@@ -7,15 +7,13 @@ public class TempLevelLoader : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Debug.Log(PlayerLevelService.Instance);
-        Debug.Log(LevelPrefab);
         try
         {
             PlayerLevelService.Instance.LoadLevel(LevelPrefab);
         }
         catch
         {
-            Debug.Log("Idk man where the fuck is it erroring");
+            Debug.Log("Idk man where the fuck is it erroring"); //NVM fixed it but this errors funny
         }
     }
 

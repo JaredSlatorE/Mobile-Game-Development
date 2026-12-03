@@ -1,10 +1,12 @@
+using System;
+using Level.UI;
 using UnityEngine;
 
 namespace Player.Level
 {
     public class PlayerLevelService : MonoBehaviour
     {
-        public static GameObject CurrentLevel;
+        public static LevelComponent CurrentLevel;
 
         public GameObject PlayerPrefab;
         public GameObject HudPrefab;
@@ -18,8 +20,11 @@ namespace Player.Level
         public bool LoadLevel(GameObject LevelPrefab)
         {
             GameObject Prefab = Instantiate(LevelPrefab);
-            Debug.Log(Prefab);
-            LoadPlayer().transform.position = Prefab.GetComponent<LevelComponent>().PlayerStartPosition;
+            CurrentLevel = Prefab.GetComponent<LevelComponent>();
+
+            LoadHUD();
+
+            LoadPlayer().transform.position = CurrentLevel.PlayerStartPosition;
             return true;
         }
 
@@ -27,11 +32,26 @@ namespace Player.Level
         public GameObject LoadPlayer()
         {
             Player = Instantiate(PlayerPrefab);
-            HUD = Instantiate(HUD);
-
-            HUD.transform.SetParent(Camera.transform);
+            Player.transform.position = CurrentLevel.PlayerStartPosition;
 
             return Player;
+        }
+        public void DestroyPlayer() //Void? Like from Tower Battles?
+        {
+            Destroy(Player);
+        }
+
+        public GameObject LoadHUD()
+        {
+            HUD = Instantiate(HudPrefab);
+
+            HUD.transform.SetParent(Camera.transform);
+            return HUD;
+        }
+
+        public void SetLevelName(string Name)
+        {
+            HUD.GetComponentInChildren<LevelTextUI>().ChangeText(Name);
         }
 
         void Awake()
