@@ -17,12 +17,14 @@ namespace Level.UI
         {
             for(int i = 0; i < LevelOrderService.LevelDataList.Levels.Count;i++)
             {
-                Debug.Log("Attempted");
                 LevelData ButtonData = LevelOrderService.LevelDataList.Levels[i];
-                GameObject Prefab = Instantiate(ButtonPrefab);
-                Prefab.transform.SetParent(ButtonParent.transform);
-                Prefab.transform.localScale = new Vector3(1,1,1);
-                Prefab.GetComponent<LevelUIButton>().Setup(ButtonData);
+                if (!ButtonData.HideInLevelScreen)
+                {
+                    GameObject Prefab = Instantiate(ButtonPrefab);
+                    Prefab.transform.SetParent(ButtonParent.transform);
+                    Prefab.transform.localScale = new Vector3(1,1,1);
+                    Prefab.GetComponent<LevelUIButton>().Setup(ButtonData);
+                }
             }
         }
     }
