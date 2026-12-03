@@ -4,7 +4,7 @@
             "LevelName": "Fuck",
             "LevelNumber": 1,
             "LevelPrefab": "Levels/Level1",
-            "HideInLevelScreen": true
+            "HideInLevelScreen": false
         },
         {
             "LevelName": "Number 2",
