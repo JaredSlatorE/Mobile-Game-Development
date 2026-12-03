@@ -1,0 +1,16 @@
+{
+    "Levels": [
+        {
+            "LevelName": "Fuck",
+            "LevelNumber": 1,
+            "LevelPrefab": "Levels/Level1",
+            "HideInLevelScreen": true
+        },
+        {
+            "LevelName": "Number 2",
+            "LevelNumber": 2,
+            "LevelPrefab" : "Levels/Level2",
+            "HideInLevelScreen" : false
+        }
+    ]
+}

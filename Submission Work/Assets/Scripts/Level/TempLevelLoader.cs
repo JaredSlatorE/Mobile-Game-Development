@@ -9,7 +9,7 @@ public class TempLevelLoader : MonoBehaviour
     {
         try
         {
-            PlayerLevelService.Instance.LoadLevel(LevelPrefab);
+            PlayerLevelService.Instance.LoadLevelFromIndex(1);
         }
         catch
         {

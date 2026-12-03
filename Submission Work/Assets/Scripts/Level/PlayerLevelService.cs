@@ -1,4 +1,7 @@
 using System;
+using System.Collections.Generic;
+using JetBrains.Annotations;
+using Level.Loading;
 using Level.UI;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -21,21 +24,41 @@ namespace Player.Level
         public Camera Camera; //Temporary Measure
 
         public static PlayerLevelService Instance {get;private set;}
-        public GameObject Player {get;private set;}
-        public GameObject HUD {get;private set;}
+        public static GameObject Player {get;private set;}
+        public static GameObject HUD {get;private set;}
 
         public static LevelState LevelState = LevelState.Ongoing;
+
+        public static LevelDataList LevelDataList;
+
+        public static int CurrentLevelIndex = 0;
         //Get this, load the level
-        public bool LoadLevel(GameObject LevelPrefab)
+        public bool LoadLevel(LevelData Data)
         {
             if (CurrentLevel) {CurrentLevel.ClearLevel();}
-            GameObject Prefab = Instantiate(LevelPrefab);
+            
+            GameObject Prefab = Instantiate(Resources.Load<GameObject>(Data.LevelPrefab));
             CurrentLevel = Prefab.GetComponent<LevelComponent>();
+            CurrentLevelIndex = Data.LevelNumber;
 
             if (!HUD) {LoadHUD();}
-
+            SetLevelName(Data.LevelName);
             LoadPlayer().transform.position = CurrentLevel.PlayerStartPosition;
             return true;
+        }
+
+        public bool LoadLevelFromIndex(int index)
+        {
+            for (int i = 0; i < LevelDataList.Levels.Count;i++)
+            {
+                if (LevelDataList.Levels[i].LevelNumber == index)
+                {
+                    LoadLevel(LevelDataList.Levels[i]);
+                    return true;
+                }
+            }
+            Debug.Log("No level from index");
+            return false;
         }
 
         //Get this, loads the player
@@ -69,10 +92,14 @@ namespace Player.Level
             switch (state)
             {
                 case LevelState.Won:
-                    Debug.Log("Congratulations, you won!");
+                if (LevelState == LevelState.Lost) {return;}
+                    HUD.gameObject.transform.Find("WinScreen").gameObject.SetActive(true);
+                    LevelState = LevelState.Won;
                     break;
                 case LevelState.Lost:
-                    Instance.HUD.gameObject.transform.Find("LooseScreen").gameObject.SetActive(true); //This shit is terrible code, please fix later
+                    if (LevelState == LevelState.Won) {return;}
+                    HUD.gameObject.transform.Find("LooseScreen").gameObject.SetActive(true); //This shit is terrible code, please fix later
+                    LevelState = LevelState.Lost;
                     break;
                 default:
                     Debug.Log("Why are you here");
@@ -80,11 +107,16 @@ namespace Player.Level
             }
         }
 
+        private void LoadLevelsJson()
+        {
+            LevelDataList = JsonUtility.FromJson<LevelDataList>(Resources.Load<TextAsset>("Levels").text);
+        }
         void Awake()
         {
             if (!Instance)
             {
                 Instance = this;
+                LoadLevelsJson();
             }
         }
     }

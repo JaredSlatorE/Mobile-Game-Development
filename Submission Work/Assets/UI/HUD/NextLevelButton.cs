@@ -9,7 +9,8 @@ namespace Level.UI
         public GameObject NextLevel; 
         public void OpenNextLevel()
         {
-            PlayerLevelService.Instance.LoadLevel(NextLevel);
+            Debug.Log(PlayerLevelService.CurrentLevelIndex + 1);
+            PlayerLevelService.Instance.LoadLevelFromIndex(PlayerLevelService.CurrentLevelIndex + 1);
             gameObject.transform.parent.gameObject.SetActive(false);
         }
 
