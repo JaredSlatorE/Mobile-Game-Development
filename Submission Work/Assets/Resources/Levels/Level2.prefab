@@ -491,6 +491,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a28083b10bcb024a96e8d275909b4c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Level.Object.LevelLooseArea
+  LevelState: 1
 --- !u!1 &6888959362251583188
 GameObject:
   m_ObjectHideFlags: 0

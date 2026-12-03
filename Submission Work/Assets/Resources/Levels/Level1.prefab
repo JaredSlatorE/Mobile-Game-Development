@@ -162,7 +162,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c1f0e5ecc7ecb840937b541f053c063, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player.Level.LevelComponent
-  LevelName: Skibidi
   PlayerStartPosition: {x: -11, y: 8.2, z: 3}
 --- !u!1 &1518886316261757902
 GameObject:

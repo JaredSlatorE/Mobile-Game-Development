@@ -29,14 +29,14 @@ namespace Player.Level
 
         public static LevelState LevelState = LevelState.Ongoing;
 
-        public static LevelDataList LevelDataList;
 
         public static int CurrentLevelIndex = 0;
         //Get this, load the level
         public bool LoadLevel(LevelData Data)
         {
+            Debug.Log(Data.LevelNumber);
             if (CurrentLevel) {CurrentLevel.ClearLevel();}
-            
+            LevelState = LevelState.Ongoing;
             GameObject Prefab = Instantiate(Resources.Load<GameObject>(Data.LevelPrefab));
             CurrentLevel = Prefab.GetComponent<LevelComponent>();
             CurrentLevelIndex = Data.LevelNumber;
@@ -49,16 +49,8 @@ namespace Player.Level
 
         public bool LoadLevelFromIndex(int index)
         {
-            for (int i = 0; i < LevelDataList.Levels.Count;i++)
-            {
-                if (LevelDataList.Levels[i].LevelNumber == index)
-                {
-                    LoadLevel(LevelDataList.Levels[i]);
-                    return true;
-                }
-            }
-            Debug.Log("No level from index");
-            return false;
+            LoadLevel(LevelOrderService.GetLevelFromIndex(index));
+            return true;
         }
 
         //Get this, loads the player
@@ -106,17 +98,11 @@ namespace Player.Level
                     break;
             }
         }
-
-        private void LoadLevelsJson()
-        {
-            LevelDataList = JsonUtility.FromJson<LevelDataList>(Resources.Load<TextAsset>("Levels").text);
-        }
         void Awake()
         {
             if (!Instance)
             {
                 Instance = this;
-                LoadLevelsJson();
             }
         }
     }

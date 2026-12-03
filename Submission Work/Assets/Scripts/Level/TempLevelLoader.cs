@@ -1,15 +1,16 @@
 using Player.Level;
+using UI.MainMenu;
 using UnityEngine;
 
 public class TempLevelLoader : MonoBehaviour
 {
-    public GameObject LevelPrefab;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         try
         {
-            PlayerLevelService.Instance.LoadLevelFromIndex(1);
+            PlayerLevelService.Instance.LoadLevelFromIndex(MainMenuService.SELECTED_LEVEL);
         }
         catch
         {
