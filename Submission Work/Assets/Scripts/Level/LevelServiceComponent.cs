@@ -1,3 +1,4 @@
+using Player.Save.Data;
 using UnityEngine;
 
 namespace Player.Level
@@ -6,12 +7,12 @@ namespace Player.Level
     {
         //Note that this is very basic, use this for ones where you just want stuff to be default;
 
-
+        public string LevelName;
         public Vector3 PlayerStartPosition;
 
         void Start()
         {
-            PlayerLevelService.Instance.SetLevelName("D");
+            PlayerLevelService.Instance.SetLevelName(LevelName);
         }
         public virtual void OnRestart()
         {
@@ -21,6 +22,7 @@ namespace Player.Level
 
         public virtual void ClearLevel()
         {
+            PlayerLevelService.Instance.DestroyPlayer();
             Destroy(gameObject);
         }
     }

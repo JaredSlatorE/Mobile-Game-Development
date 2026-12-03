@@ -15,6 +15,7 @@ namespace Level.UI
         public void RestartLevel()
         {
             PlayerLevelService.CurrentLevel.OnRestart();
+            gameObject.transform.parent.gameObject.SetActive(false); //This is terrible code p2, please fix
         }
     }
 }
