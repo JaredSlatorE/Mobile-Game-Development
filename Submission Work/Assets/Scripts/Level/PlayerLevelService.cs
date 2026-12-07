@@ -30,11 +30,10 @@ namespace Player.Level
         public static LevelState LevelState = LevelState.Ongoing;
 
 
-        public static int CurrentLevelIndex = 0;
+        public static int CurrentLevelIndex = 1;
         //Get this, load the level
         public bool LoadLevel(LevelData Data)
         {
-            Debug.Log(Data.LevelNumber);
             if (CurrentLevel) {CurrentLevel.ClearLevel();}
             LevelState = LevelState.Ongoing;
             GameObject Prefab = Instantiate(Resources.Load<GameObject>(Data.LevelPrefab));
