@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2180810769661126483}
   - component: {fileID: 6479412653779633927}
+  - component: {fileID: 7398113833408675425}
   m_Layer: 0
   m_Name: Singletons
   m_TagString: Untagged
@@ -44,4 +45,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca3eeba9afbc87b4f965a16e9ed9bbf2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player.Level.PlayerLevelService
-  Instance: {fileID: 0}
+  PlayerPrefab: {fileID: 0}
+  HudPrefab: {fileID: 0}
+  Camera: {fileID: 0}
+--- !u!114 &7398113833408675425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3124292153676515528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bebe479a002de754784875eaf4f3731a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Mobile.MobileService
+  PauseMenuAsset: {fileID: 4354177839692463633, guid: f6062945ba7842c44a1bf91ec5deff98, type: 3}

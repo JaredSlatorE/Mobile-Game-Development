@@ -1,6 +1,6 @@
+using Game.State;
 using Level.Loading;
 using TMPro;
-using UI.MainMenu;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -21,8 +21,8 @@ namespace Level.UI
 
         public void OnClick()
         {
-            MainMenuService.SELECTED_LEVEL = LocalData.LevelNumber;
-            Debug.Log(MainMenuService.SELECTED_LEVEL);
+            GameStateService.SELECTED_LEVEL = LocalData.LevelNumber;
+            Debug.Log(GameStateService.SELECTED_LEVEL);
             SceneManager.LoadScene("TestScene");
         }
     }
