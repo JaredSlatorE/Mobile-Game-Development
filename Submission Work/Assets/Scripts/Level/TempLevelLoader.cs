@@ -1,5 +1,5 @@
+using Game.State;
 using Player.Level;
-using UI.MainMenu;
 using UnityEngine;
 
 public class TempLevelLoader : MonoBehaviour
@@ -10,7 +10,7 @@ public class TempLevelLoader : MonoBehaviour
     {
         try
         {
-            PlayerLevelService.Instance.LoadLevelFromIndex(MainMenuService.SELECTED_LEVEL);
+            PlayerLevelService.Instance.LoadLevelFromIndex(GameStateService.SELECTED_LEVEL);
         }
         catch
         {
