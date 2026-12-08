@@ -319,8 +319,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b7c6d68462a2ac45a6a1d1cc67cb1ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  LevelSelect: {fileID: 995362718139080669}
-  MenuToClose: {fileID: 2291512020479534229}
+  LevelSelect: {fileID: 4534705859513361390}
+  MenuToClose: {fileID: 1185844017693234692}
 --- !u!1 &2291512020479534229
 GameObject:
   m_ObjectHideFlags: 0
@@ -931,7 +931,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2227100948796742326, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3071050414600557093, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_Size
@@ -951,11 +951,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6819164818505506373, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6819164818505506373, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6819164818505506373, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_AnchorMin.x
@@ -963,19 +963,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7112777642852369679, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7112777642852369679, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7112777642852369679, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: -17
       objectReference: {fileID: 0}
     - target: {fileID: 9075234332232570757, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: -700
       objectReference: {fileID: 0}
     - target: {fileID: 9075234332232570757, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -992,5 +992,10 @@ PrefabInstance:
 --- !u!224 &3840457875934285416 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1534265535912490800, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
+  m_PrefabInstance: {fileID: 2307745677290649944}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &4534705859513361390 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2227100948796742326, guid: bf787c64284804b4a8c3bc7579007fa6, type: 3}
   m_PrefabInstance: {fileID: 2307745677290649944}
   m_PrefabAsset: {fileID: 0}
