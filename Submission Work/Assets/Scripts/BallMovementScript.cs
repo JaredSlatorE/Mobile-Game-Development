@@ -37,6 +37,7 @@ namespace Ball.Movement
             {
                 CalculateAccelerometerMovement(Accelerometer);
             }
+            Debug.Log(IsOnGround);
         }
 
         private void CalculateAccelerometerMovement(Accelerometer accelerometer)
