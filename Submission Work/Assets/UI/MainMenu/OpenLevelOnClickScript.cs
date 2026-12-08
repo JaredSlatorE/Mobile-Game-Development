@@ -1,3 +1,4 @@
+using Game.State;
 using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -20,6 +21,7 @@ namespace UI.Click {
         void click()
         {
             SceneManager.LoadScene(SceneName);
+            GameStateService.State = GameState.Ingame;
         }
     }
 }
