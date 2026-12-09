@@ -35,8 +35,9 @@ namespace Player.Level
         public bool LoadLevel(LevelData Data)
         {
             if (CurrentLevel) {CurrentLevel.ClearLevel();}
-            LevelState = LevelState.Ongoing;
             GameObject Prefab = Instantiate(Resources.Load<GameObject>(Data.LevelPrefab));
+            if (Prefab.IsUnityNull()) {return false;}
+            LevelState = LevelState.Ongoing;
             CurrentLevel = Prefab.GetComponent<LevelComponent>();
             CurrentLevelIndex = Data.LevelNumber;
 
@@ -48,8 +49,7 @@ namespace Player.Level
 
         public bool LoadLevelFromIndex(int index)
         {
-            LoadLevel(LevelOrderService.GetLevelFromIndex(index));
-            return true;
+            return LoadLevel(LevelOrderService.GetLevelFromIndex(index));
         }
 
         //Get this, loads the player

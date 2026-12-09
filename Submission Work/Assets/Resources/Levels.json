@@ -11,6 +11,12 @@
             "LevelNumber": 2,
             "LevelPrefab" : "Levels/Level2",
             "HideInLevelScreen" : false
+        },
+        {
+            "LevelName": "Level 3 (Not rushed i swear)",
+            "LevelNumber": 3,
+            "LevelPrefab" : "Levels/Level3",
+            "HideInLevelScreen" : false
         }
     ]
 }
