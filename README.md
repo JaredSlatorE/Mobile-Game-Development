@@ -2,6 +2,11 @@
 
 Proposal is inside of the GitHub wiki
 
+# Installation Guide
+
+(Pretend I have an APK file here wow)
+Put APK file on your phone and run the game lol.
+
 # AI Usage 
 
 Use 1: Issue where Unity could not build to mobile due to a file permission error. I checked forums about the issue and the solutions were either not relevant to my current code or would take too much time away from development. Gemini Hydrogen High was used to debug this issue. It had no impact on the games code as the solution was due to deleting files and OneDrive syncing.
