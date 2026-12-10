@@ -23,7 +23,7 @@ namespace Level.UI
         {
             GameStateService.SELECTED_LEVEL = LocalData.LevelNumber;
             Debug.Log(GameStateService.SELECTED_LEVEL);
-            SceneManager.LoadScene("TestScene");
+            SceneManager.LoadScene("GameScene");
         }
     }
 }
