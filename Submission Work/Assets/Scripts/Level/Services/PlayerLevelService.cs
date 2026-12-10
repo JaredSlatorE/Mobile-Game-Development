@@ -48,6 +48,8 @@ namespace Player.Level
             
             SetLevelName(Data.LevelName);
             LoadPlayer();
+
+            Camera.transform.position = CurrentLevel.CameraPostion.transform.position;
             return true;
         }
 

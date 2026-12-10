@@ -1,9 +1,7 @@
 using Game.State;
 using Mobile;
-using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.SocialPlatforms;
 using UnityEngine.UI;
 
 namespace UI.Click {

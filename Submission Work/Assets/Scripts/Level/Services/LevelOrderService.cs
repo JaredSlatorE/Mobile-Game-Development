@@ -44,7 +44,6 @@ namespace Level.Loading
             {
                 if (LevelDataList.Levels[i].LevelNumber == index)
                 {
-                    
                     return LevelDataList.Levels[i];
                 }
             }
