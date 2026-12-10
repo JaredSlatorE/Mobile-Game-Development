@@ -46,8 +46,8 @@ namespace Mobile
             if (PauseMenu.IsUnityNull()) {return;}
             if (state)
             {
-                Time.timeScale = 0;
                 PauseMenu.SetActive(true);
+                Time.timeScale = 0;
                 Debug.Log("Hi");
             }
             else

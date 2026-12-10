@@ -17,10 +17,4 @@ public class TempLevelLoader : MonoBehaviour
             Debug.Log("Idk man where the fuck is it erroring"); //NVM fixed it but this errors funny
         }
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
