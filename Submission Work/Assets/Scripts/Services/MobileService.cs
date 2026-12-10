@@ -8,8 +8,9 @@ namespace Mobile
 {
     public class MobileService : MonoBehaviour
     {
-        public GameObject PauseMenuAsset;
         public static MobileService instance;
+
+        public bool GamePaused = false;
 
         private GameObject PauseMenu;
         public void Start()
@@ -35,9 +36,11 @@ namespace Mobile
         {
             if (!focus && GameStateService.State == GameState.Ingame)
             {
-                if (!PauseMenu.IsUnityNull()) {return;}
-                PauseMenu = Instantiate(PauseMenuAsset);
-                PauseMenu.transform.SetParent(PlayerLevelService.HUD.transform);
+                if (GamePaused) {return;}
+                if (!PauseMenu) {PauseMenu = PlayerLevelService.HUD.transform.Find("PauseMenu").gameObject;}
+                GamePaused = true;
+                Debug.Log(PauseMenu);
+                PauseMenu.SetActive(true);
                 Time.timeScale = 0;
             }
         }

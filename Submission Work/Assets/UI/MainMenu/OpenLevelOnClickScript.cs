@@ -1,4 +1,6 @@
 using Game.State;
+using Mobile;
+using Mono.Cecil.Cil;
 using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -20,6 +22,13 @@ namespace UI.Click {
         // Update is called once per frame
         void click()
         {
+            if (MobileService.instance)
+            {
+                if (MobileService.instance.GamePaused)
+                {
+                    return;
+                }
+            }
             SceneManager.LoadScene(SceneName);
             GameStateService.State = GameState.Ingame;
         }
