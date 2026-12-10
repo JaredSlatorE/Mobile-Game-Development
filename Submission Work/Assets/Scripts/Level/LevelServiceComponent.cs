@@ -8,8 +8,6 @@ namespace Player.Level
     {
         //Note that this is very basic, use this for ones where you just want stuff to be default;
 
-        public Vector3 PlayerStartPosition;
-
         public virtual void OnStart() {}
         public virtual void OnRestart()
         {
