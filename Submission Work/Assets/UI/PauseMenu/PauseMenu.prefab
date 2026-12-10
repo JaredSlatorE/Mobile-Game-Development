@@ -809,3 +809,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI.Click.OpenLevelOnClickScript
   SceneName: MainMenu
+  RunWhenPaused: 1

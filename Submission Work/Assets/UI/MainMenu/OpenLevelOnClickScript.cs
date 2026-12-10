@@ -11,6 +11,7 @@ namespace UI.Click {
     {
         public string SceneName;
         private Button Button;
+        public bool RunWhenPaused = false;
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
@@ -23,7 +24,7 @@ namespace UI.Click {
         {
             if (MobileService.instance)
             {
-                if (MobileService.instance.GamePaused)
+                if (MobileService.instance.GamePaused && !RunWhenPaused)
                 {
                     return;
                 }
