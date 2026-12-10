@@ -19,9 +19,15 @@
             "HideInLevelScreen" : false
         },
         {
-            "LevelName": "3",
+            "LevelName": "4",
             "LevelNumber": 4,
             "LevelPrefab" : "Levels/Level4",
+            "HideInLevelScreen" : false
+        },
+        {
+            "LevelName": "5",
+            "LevelNumber": 5,
+            "LevelPrefab" : "Levels/Level5",
             "HideInLevelScreen" : false
         }
     ]

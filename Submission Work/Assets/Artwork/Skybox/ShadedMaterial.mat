@@ -52,7 +52,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Colour: 0
-    - _OutlineSize: 0.1
+    - _OutlineSize: 0.01
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Size: 0.5
