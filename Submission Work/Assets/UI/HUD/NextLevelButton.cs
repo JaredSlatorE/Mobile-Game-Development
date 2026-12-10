@@ -1,3 +1,4 @@
+using Level.Loading;
 using Player.Level;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -9,13 +10,14 @@ namespace Level.UI
     {
         public void OpenNextLevel()
         {
-            if (PlayerLevelService.Instance.LoadLevelFromIndex(PlayerLevelService.CurrentLevelIndex + 1))
+            if (LevelOrderService.GetLevelFromIndex(PlayerLevelService.CurrentLevelIndex + 1).LevelPrefab == null)
             {
-                gameObject.transform.parent.gameObject.SetActive(false);
+                SceneManager.LoadScene("MainMenu");
             }
             else
             {
-                SceneManager.LoadScene("MainMenu");
+                PlayerLevelService.Instance.LoadLevelFromIndex(PlayerLevelService.CurrentLevelIndex + 1);
+                gameObject.transform.parent.gameObject.SetActive(false);
             }
         }
 
