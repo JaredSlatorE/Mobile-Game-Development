@@ -1,21 +1,27 @@
 {
     "Levels": [
         {
-            "LevelName": "Rushed as hell",
+            "LevelName": "1",
             "LevelNumber": 1,
             "LevelPrefab": "Levels/Level1",
             "HideInLevelScreen": false
         },
         {
-            "LevelName": "Number 2",
+            "LevelName": "2",
             "LevelNumber": 2,
             "LevelPrefab" : "Levels/Level2",
             "HideInLevelScreen" : false
         },
         {
-            "LevelName": "Level 3 (Not rushed i swear)",
+            "LevelName": "3",
             "LevelNumber": 3,
             "LevelPrefab" : "Levels/Level3",
+            "HideInLevelScreen" : false
+        },
+        {
+            "LevelName": "3",
+            "LevelNumber": 4,
+            "LevelPrefab" : "Levels/Level4",
             "HideInLevelScreen" : false
         }
     ]
