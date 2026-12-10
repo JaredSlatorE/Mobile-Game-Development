@@ -34,16 +34,22 @@ namespace Player.Level
         //Get this, load the level
         public bool LoadLevel(LevelData Data)
         {
-            if (CurrentLevel) {CurrentLevel.ClearLevel();}
+            if (CurrentLevel) 
+            {
+                CurrentLevel.ClearLevel();
+            }
             GameObject Prefab = Instantiate(Resources.Load<GameObject>(Data.LevelPrefab));
-            if (Prefab.IsUnityNull()) {return false;}
+            if (Prefab.IsUnityNull()) 
+            {
+                return false;
+            }
             LevelState = LevelState.Ongoing;
             CurrentLevel = Prefab.GetComponent<LevelComponent>();
             CurrentLevelIndex = Data.LevelNumber;
 
             if (!HUD) {LoadHUD();}
             SetLevelName(Data.LevelName);
-            LoadPlayer().transform.position = CurrentLevel.PlayerStartPosition;
+            LoadPlayer().transform.position = CurrentLevel.transform.Find("StartPosition").transform.position;
             return true;
         }
 
