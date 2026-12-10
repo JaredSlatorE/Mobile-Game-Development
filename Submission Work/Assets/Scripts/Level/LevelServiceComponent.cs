@@ -6,7 +6,6 @@ namespace Player.Level
 {
     public class LevelComponent : MonoBehaviour
     {
-        public Vector3 CameraPostion;
         //Note that this is very basic, use this for ones where you just want stuff to be default;
 
         public virtual void OnStart() {}

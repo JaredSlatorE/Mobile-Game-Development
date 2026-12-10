@@ -49,7 +49,8 @@ namespace Player.Level
             SetLevelName(Data.LevelName);
             LoadPlayer();
 
-            Camera.transform.position = CurrentLevel.CameraPostion;
+            Debug.Log(Camera.transform.position);
+            Camera.transform.position = CurrentLevel.transform.Find("CameraPos").gameObject.transform.position;
             return true;
         }
 
