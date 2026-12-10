@@ -36,13 +36,26 @@ namespace Mobile
         {
             if (!focus && GameStateService.State == GameState.Ingame)
             {
-                if (GamePaused) {return;}
-                if (!PauseMenu) {PauseMenu = PlayerLevelService.HUD.transform.Find("PauseMenu").gameObject;}
-                GamePaused = true;
-                Debug.Log(PauseMenu);
-                PauseMenu.SetActive(true);
-                Time.timeScale = 0;
+                SetGamePauseState(true);
             }
         }
+
+        public void SetGamePauseState(bool state)
+        {
+            PauseMenu = PlayerLevelService.HUD.transform.Find("PauseMenu").gameObject;
+            if (PauseMenu.IsUnityNull()) {return;}
+            if (state)
+            {
+                Time.timeScale = 0;
+                PauseMenu.SetActive(true);
+                Debug.Log("Hi");
+            }
+            else
+            {
+                Time.timeScale = 1;
+                PauseMenu.SetActive(false);
+            }
+            GamePaused = state;
+        } 
     }
 }

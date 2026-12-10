@@ -1665,6 +1665,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI.Click.OpenLevelOnClickScript
   SceneName: MainMenu
+  RunWhenPaused: 1
 --- !u!1001 &4100976325736036155
 PrefabInstance:
   m_ObjectHideFlags: 0

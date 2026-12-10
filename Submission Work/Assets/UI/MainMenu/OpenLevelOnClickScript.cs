@@ -29,6 +29,8 @@ namespace UI.Click {
                     return;
                 }
             }
+
+            if (RunWhenPaused) {MobileService.instance.SetGamePauseState(false);}
             SceneManager.LoadScene(SceneName);
             GameStateService.State = GameState.Ingame;
         }

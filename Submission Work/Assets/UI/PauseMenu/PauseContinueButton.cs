@@ -7,9 +7,7 @@ namespace UI.Pause
         public GameObject Container;
         public void OnClick()  
         {
-            Time.timeScale = 1;
-            Container.SetActive(false);
-            MobileService.instance.GamePaused = false;
+            MobileService.instance.SetGamePauseState(false);
         }
 
     }
