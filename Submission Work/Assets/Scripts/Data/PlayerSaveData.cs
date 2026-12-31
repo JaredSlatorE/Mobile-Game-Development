@@ -6,6 +6,6 @@ namespace Player.Save.Data
     {
         public int Level;
         public int Coins;
-        public string IDKMANINEEDVARIABLENAMES;
+        public int GamerPoints;
     }
 }

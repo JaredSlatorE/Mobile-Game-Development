@@ -48,7 +48,6 @@ namespace Mobile
             {
                 PauseMenu.SetActive(true);
                 Time.timeScale = 0;
-                Debug.Log("Hi");
             }
             else
             {
